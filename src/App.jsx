@@ -50,7 +50,7 @@ const toggleTask = (indexToToggle) => {
               className="task"
               onClick={() => toggleTask(index)}
             >
-              <span className={task.completed ? "completed" : ""}>⚽ {task.text}</span>
+              <span className={task.completed ? "completed" : ""}>🔨 {task.text}</span>
               <button
                 onClick={(e) => {
                     e.stopPropagation();
